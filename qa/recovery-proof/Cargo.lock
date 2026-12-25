@@ -3584,9 +3584,19 @@ dependencies = [
  "zakura-orchard 8.0.0-alpha.5",
  "zakura-primitives 8.0.0-alpha.5",
  "zakura-protocol 8.0.0-alpha.5",
+ "zakura-recovery-tree",
  "zakura-sapling-crypto 8.0.0-alpha.5",
  "zakura-state",
  "zakura-transparent 8.0.0-alpha.5",
+]
+
+[[package]]
+name = "zakura-recovery-tree"
+version = "0.1.0"
+source = "git+https://github.com/zakura-core/wallet-libraries?rev=cf91196e07b3e1b6f43798d9d87f9ee76263e4af#cf91196e07b3e1b6f43798d9d87f9ee76263e4af"
+dependencies = [
+ "blake2s_simd",
+ "thiserror",
 ]
 
 [[package]]
